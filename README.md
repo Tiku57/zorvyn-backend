@@ -145,3 +145,7 @@ The application runs on **port 8080** by default to avoid conflicts with common 
 - Rate limiting & API throttling  
 - Advanced analytics (monthly trends, forecasts)  
 - Docker containerization  
+
+## 👨‍💻 Author
+
+Created by Aaditya Sattawan
